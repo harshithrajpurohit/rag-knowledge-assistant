@@ -1,0 +1,710 @@
+{
+  "summary": {
+    "total_questions": 50,
+    "in_scope_questions": 45,
+    "retrieval_hit_rate": 1.0,
+    "answer_accuracy": 0.82
+  },
+  "results": [
+    {
+      "id": 1,
+      "question": "What are the standard core working hours at Acme Cloud Corp?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The standard core working hours are\u202f10:00\u202fAM\u202fto\u202f4:00\u202fPM local time, Monday through Friday\u202f[company_handbook.md, p.1].",
+      "keyword_match": false
+    },
+    {
+      "id": 2,
+      "question": "How many hours per week are employees expected to work?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Employees are expected to work\u202f40\u202fhours per week\u202f[company_handbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 3,
+      "question": "Which days are in-office for engineering and product teams?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Engineering and product teams are required to work in the office on **Tuesdays and Thursdays**.\u202f[company_handbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 4,
+      "question": "Which days are remote-eligible?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The remote\u2011eligible days are **Monday, Wednesday, and Friday**\u3010company_handbook.md, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 5,
+      "question": "Who must approve fully remote exceptions?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "security_policy.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Fully remote exceptions require approval from a Vice President (VP)\u202f[company_handbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 6,
+      "question": "How many PTO days do full-time employees receive per year?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Full\u2011time employees receive **20\u202fdays of Paid Time Off per calendar year**\u3010company_handbook.md, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 7,
+      "question": "At what monthly rate does PTO accrue?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Full\u2011time employees accrue PTO at a rate of **1.67 days per month**\u202f[company_handbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 8,
+      "question": "How many unused PTO days can roll over into the next year?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Up to\u202f5\u202funused PTO days may roll over into the next calendar year.\u202f[company_handbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 9,
+      "question": "How many paid sick leave days are provided per year?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "The company provides up to **10 paid sick\u2011leave days per year** for each employee\u202f[company_handbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 10,
+      "question": "How many paid company holidays does Acme observe annually?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "Acme observes **11 paid company holidays** each year\u202f[company_handbook.md, p.1]\u30101\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 11,
+      "question": "What dates are covered by Winter Break?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "security_policy.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Winter Break runs from\u202fDecember\u202f25\u202fthrough\u202fDecember\u202f31\u202feach year\u3010company_handbook.md, p.1\u3011.",
+      "keyword_match": false
+    },
+    {
+      "id": 12,
+      "question": "What is the annual home-office stipend amount?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The annual home\u2011office stipend is **$1,200** per employee.\u202f[company_handbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 13,
+      "question": "Within how many days must home-office receipts be submitted via Expensify?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Home\u2011office receipts must be submitted via Expensify within\u202f30\u202fdays of purchase\u3010company_handbook.md, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 14,
+      "question": "What is the daily domestic business travel meal reimbursement limit?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "The daily domestic business\u2011travel meal reimbursement limit is **$75 per day**\u3010company_handbook.md, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 15,
+      "question": "What is the daily international business travel meal reimbursement limit?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The daily reimbursement limit for meals on international business travel is **$100 per day**\u202f[company_handbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 16,
+      "question": "Is alcohol reimbursable on business travel?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "security_policy.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "No. Alcohol is not reimbursable on business travel.\u202f[1, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 17,
+      "question": "What is the annual Learning and Development budget?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The annual Learning & Development budget is **$2,000 per full\u2011time employee**.\u202f[1, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 18,
+      "question": "When is manager approval required for L&D expenses?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Manager approval is needed for any single Learning & Development expense that exceeds $500.\u202f[company_handbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 19,
+      "question": "How many weeks of paid parental leave do primary caregivers receive?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Primary caregivers receive **16 weeks** of 100% paid parental leave\u202f[company_handbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 20,
+      "question": "How many weeks of paid parental leave do secondary caregivers receive?",
+      "expected_source": "company_handbook.md",
+      "retrieved_sources": [
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Secondary caregivers receive **8 weeks** of paid parental leave [company_handbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 21,
+      "question": "Which SSO provider is required for all corporate accounts?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "All corporate accounts must use Single Sign\u2011On (SSO) via **Okta**.\u202f[1, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 22,
+      "question": "What MFA methods are required for corporate accounts?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "company_handbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "Corporate accounts must use Single Sign\u2011On (SSO) through Okta and employ hardware\u2011backed multi\u2011factor authentication\u2014specifically YubiKey or WebAuthn. SMS\u2011based MFA is not allowed.\u202f[security_policy.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 23,
+      "question": "Is SMS-based MFA allowed?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "No. SMS\u2011based multi\u2011factor authentication is prohibited.\u202f[security_policy.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 24,
+      "question": "What is the minimum password length for non-SSO local or service accounts?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "The policy requires that passwords for non\u2011SSO local or service accounts be at least **16 characters** long\u202f[security_policy.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 25,
+      "question": "Where must non-SSO service account passwords be stored?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "Non\u2011SSO local or service\u2011account passwords must be stored in\u202f1Password.\u202f[1, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 26,
+      "question": "What full-disk encryption tools are used on macOS and Windows laptops?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Company laptops must use **FileVault** for full\u2011disk encryption on macOS and **BitLocker** on Windows\u202f[security_policy.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 27,
+      "question": "What is the maximum screen auto-lock timeout on company laptops?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "The screen auto\u2011lock on company laptops must be configured to 5\u202fminutes or less\u202f\u2014\u202fthat is the maximum allowed timeout.\u202f[security_policy.md, p.1]",
+      "keyword_match": false
+    },
+    {
+      "id": 28,
+      "question": "Which corporate EDR agent is installed on laptops?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md"
+      ],
+      "answer": "The corporate endpoint detection and response (EDR) agent installed on laptops is **CrowdStrike Falcon**\u30101, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 29,
+      "question": "What are the four data classification levels?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "The four data\u2011classification levels are:\n\n- **Public**  \n- **Internal**  \n- **Confidential**  \n- **Restricted**  \n\n[source: security_policy.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 30,
+      "question": "Which data classification includes customer PII and source code?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "The **Confidential** data classification includes customer PII and source code.\u202f[1, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 31,
+      "question": "Within how many hours must suspected phishing or lost devices be reported?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "Suspected phishing, lost devices, or unauthorized access must be reported within **1\u202fhour**.\u202f[security_policy.md, p.1]",
+      "keyword_match": false
+    },
+    {
+      "id": 32,
+      "question": "What Slack channel and email are used to report security incidents?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Security incidents should be reported to the **#sec-incidents** Slack channel or emailed to **security@acmecloud.example**\u30101, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 33,
+      "question": "How quickly does the SOC triage Severity-1 incidents?",
+      "expected_source": "security_policy.md",
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "The SOC triages Severity\u20111 incidents within\u202f15\u202fminutes, 24\u202fhours a day, 7\u202fdays a week\u3010security_policy.md, p.1\u3011.",
+      "keyword_match": false
+    },
+    {
+      "id": 34,
+      "question": "What CI/CD tool is used for all production deployments?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "All production deployments are performed using **GitHub Actions**\u202f[engineering_runbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 35,
+      "question": "How many approving reviews are required on a pull request?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "Two approving reviews are required on each pull request.\u202f[engineering_runbook.md, p.1]",
+      "keyword_match": false
+    },
+    {
+      "id": 36,
+      "question": "What percentage of traffic does a canary deployment roll out to initially?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "The initial canary deployment routes **5\u202f% of production traffic** before it is promoted to full rollout. [engineering_runbook.md, p.1]",
+      "keyword_match": false
+    },
+    {
+      "id": 37,
+      "question": "What HTTP 5xx error rate triggers an automatic rollback?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "An automatic rollback is triggered when the HTTP\u202f5xx error rate exceeds **1.0%**\u3010engineering_runbook.md, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 38,
+      "question": "What p99 latency threshold triggers an automatic rollback?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The automatic rollback is triggered when the p99 latency exceeds **800\u202fms**\u3010engineering_runbook.md, p.1\u3011.",
+      "keyword_match": false
+    },
+    {
+      "id": 39,
+      "question": "How long is a primary on-call shift and when does it rotate?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Primary on\u2011call shifts last **7\u202fdays** and they rotate **every Monday at\u202f09:00\u202fUTC**\u3010engineering_runbook.md, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 40,
+      "question": "What is the weekly on-call stipend?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "The weekly on\u2011call stipend is **$500** per engineer.\u202f[engineering_runbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 41,
+      "question": "After how many minutes does PagerDuty escalate an unacknowledged Sev-1 alert to secondary on-call?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "security_policy.md",
+        "security_policy.md"
+      ],
+      "answer": "PagerDuty escalates an unacknowledged Sev\u20111 alert to the secondary on\u2011call after **5 minutes**\u202f[engineering_runbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 42,
+      "question": "Where do production PostgreSQL clusters run?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "Production PostgreSQL clusters run on AWS RDS with Multi\u2011AZ failover enabled.\u202f[engineering_runbook.md, p.1]",
+      "keyword_match": true
+    },
+    {
+      "id": 43,
+      "question": "How many days are automated daily database snapshots retained?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "Automated daily database snapshots are retained for **35 days**\u202f[engineering_runbook.md, p.1].",
+      "keyword_match": true
+    },
+    {
+      "id": 44,
+      "question": "What is the Core API monthly uptime SLO?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "security_policy.md"
+      ],
+      "answer": "The Core API monthly uptime SLO is **99.95%**\u202fmonthly uptime\u30101, p.1\u3011.",
+      "keyword_match": true
+    },
+    {
+      "id": 45,
+      "question": "Within how many hours is a Post-Incident Review required for Sev-1 and Sev-2 incidents?",
+      "expected_source": "engineering_runbook.md",
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "security_policy.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "A Post\u2011Incident Review must be completed within **48\u202fhours** of a Sev\u20111 or Sev\u20112 incident.\u202f[engineering_runbook.md, p.1]",
+      "keyword_match": false
+    },
+    {
+      "id": 46,
+      "question": "What is the CEO's personal phone number?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "company_handbook.md",
+        "security_policy.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md"
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "keyword_match": true
+    },
+    {
+      "id": 47,
+      "question": "Does Acme Cloud Corp offer a 401(k) matching percentage?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "keyword_match": true
+    },
+    {
+      "id": 48,
+      "question": "What is the wifi password for the Tokyo office?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "security_policy.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "keyword_match": true
+    },
+    {
+      "id": 49,
+      "question": "Which Kubernetes version is used in production?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "engineering_runbook.md",
+        "engineering_runbook.md",
+        "security_policy.md",
+        "company_handbook.md",
+        "company_handbook.md"
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "keyword_match": true
+    },
+    {
+      "id": 50,
+      "question": "What is the stock ticker symbol of Acme Cloud Corp?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "security_policy.md",
+        "company_handbook.md",
+        "engineering_runbook.md",
+        "company_handbook.md",
+        "security_policy.md"
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "keyword_match": true
+    }
+  ]
+}
